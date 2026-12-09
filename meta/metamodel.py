@@ -374,6 +374,8 @@ class Topic:
     listLimit: int = 200
     cargo: bool = False
     headerTabs: bool = False
+    # wiki markup of the default view of the template replacing the generic table
+    defaultView: Optional[str] = None
     context: Optional[str] = None
     properties: Dict[str, "Property"] = field(default_factory=dict)
     sourceTopicLinks: Dict[str, "TopicLink"] = field(default_factory=dict)
